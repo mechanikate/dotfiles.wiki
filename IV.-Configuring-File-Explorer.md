@@ -1,4 +1,4 @@
-[prev ](https://github.com/mechanikate/dotfiles/wiki/III.-LSP)|[ next](https://github.com/mechanikate/dotfiles/wiki/V.-CMP)
+[prev ](https://github.com/mechanikate/dotfiles/wiki/III.-LSP)|[ next](https://github.com/mechanikate/dotfiles/wiki/V.-Themes)
 
 File Explorer (or `nvim-tree`) is a neat plugin. Install it by adding this to your `init.vim`:
 ```vim
