@@ -1,3 +1,4 @@
+prev | [next](https://github.com/mechanikate/dotfiles/wiki/II.-Configuring-TreeSitter)
 This will be my guide on **configuring** Neovim.
 I've just started using it, so I'll try to update this as I go.
 # Prerequisites
