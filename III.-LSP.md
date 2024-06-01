@@ -7,6 +7,8 @@ We've got quite a bit of plugins this time around, add all of these (!):
 Plug 'neovim/nvim-lspconfig'               
 Plug 'williamboman/mason-lspconfig.nvim'
 Plug 'VonHeikemen/lsp-zero.nvim', {'branch': 'v1.x'}
+Plug 'L3MON4D3/LuaSnip'             
+Plug 'rafamadriz/friendly-snippets'
 " Autocompletion Engine
 Plug 'hrsh7th/nvim-cmp'         
 Plug 'hrsh7th/cmp-nvim-lsp'    
