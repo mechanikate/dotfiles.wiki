@@ -1,1 +1,1 @@
-Welcome to the dotfiles wiki!
+Welcome to my Neovim configuration tutorial!
